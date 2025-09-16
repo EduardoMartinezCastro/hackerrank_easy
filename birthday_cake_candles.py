@@ -1,3 +1,22 @@
+"""
+    From an array of integers ARR of size N, get the largest integer of size S
+    and print its number of occurrences inside of it
+
+    1 <= N <= 10e5
+    1 <= ARR[i] <= 10e7
+
+    SOLUTION
+
+    Time complexity: O(n)
+    Extra space: O(n)
+
+    Used a dict to store the count of number occurences; and an auxiliary variable
+    to keep track of largest element.
+
+ 
+"""
+
+
 def birthdayCakeCandles(candles):
     # Write your code here
     candles_count = dict()
